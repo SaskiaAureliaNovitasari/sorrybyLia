@@ -3,7 +3,9 @@ Aku minta maaf kalau kemarahanku kemarin terlalu besar, kalau kata kata ku menya
 
 Terlepas dari semua itu, aku bersyukur kamu memilih tidak menyerah tentang aku, dan hubungan kita. Makasiii sayang sudah meyakinkan aku kembali, selalu mencari cara untuk membuat kita kembali baik baik saja. MAAF sayang untuk bagian dari diri aku yang membuatmu kesulitan. Makasih sudah memilih untuk bertahan sayang❤️
 
-Aku cuma pengen kamu tau, rasa sayangku ga akan pernah berubah. I love you till the End, All.`;
+Aku cuma pengen kamu tau, rasa sayangku ga akan pernah berubah. I love you till the End, All.
+
+`;
 
 function showLetter() {
   document.getElementById("introText").style.opacity = 0;
