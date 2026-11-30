@@ -8,11 +8,13 @@ body {
   background: #1e1e2f;
   color: #fff;
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
-  height: 100vh;
+  min-height: 100vh;
   flex-direction: column;
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: 30px 0;
 }
 .intro {
   text-align: center;
@@ -43,12 +45,12 @@ body {
     #d2d2d2 28px
   );
   color: #333;
-  padding: 30px 30px 30px 70px;
+  padding: 30px 30px 50px 70px;
   border-radius: 10px;
   width: 80%;
   max-width: 500px;
-  height: auto;
   min-height: 600px;
+  height: auto;
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
   font-size: 1.1rem;
   line-height: 1.6;
@@ -60,8 +62,8 @@ body {
   overflow: visible;
 }
 .letter p {
-  margin-top: -55px;
-  overflow: hidden;
+  margin-top: 0;
+  overflow: visible;
 }
 .letter::before {
   content: "";
