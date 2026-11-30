@@ -35,8 +35,7 @@ body {
   background: #b1acad;
 }
 .letter {
-  height: auto;
-  min-height: 600px;
+  display: none;
   background: repeating-linear-gradient(
     to bottom,
     #fdf6e3 0px,
@@ -48,7 +47,8 @@ body {
   border-radius: 10px;
   width: 80%;
   max-width: 500px;
-  height: 600px;
+  height: auto;
+  min-height: 600px;
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
   font-size: 1.1rem;
   line-height: 1.6;
